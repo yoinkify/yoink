@@ -29,8 +29,8 @@ importers:
         specifier: ^5.3.0
         version: 5.3.0
       '@linear/sdk':
-        specifier: ^95.2.0
-        version: 95.2.0(graphql@16.13.2)
+        specifier: ^104.2.0
+        version: 104.2.0(graphql@16.13.2)
       fflate:
         specifier: ^0.8.3
         version: 0.8.3
@@ -426,9 +426,9 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@linear/sdk@95.2.0':
-    resolution: {integrity: sha512-hH1nZNYjvdI62VtmwCP2WX6LLxMoEOSjUfKhIFpmhjPcLsva5oapbTOpubZrdcy1Ca2Icezm/OyYrGuc4kg8cg==}
-    engines: {node: '>=18.x'}
+  '@linear/sdk@104.2.0':
+    resolution: {integrity: sha512-TEg1zvUeVeGb1u98nroJlij5D4pV6tsI3vhDGKcycqScJ4rEQizvXcbTkgKvffkK/5uBaNYToJnxmj77If0E8w==}
+    engines: {node: ^20.19.0 || >=22.12.0}
 
   '@next/env@16.4.5':
     resolution: {integrity: sha512-JwSPwpdkZL5VMl2jA/q+JI8MZdweAL3xmw5/tb9y/TLtmS0YXZnmYDzSihwk8xTj1OL+WM53gTqaj96yuLp6Xw==}
@@ -2656,7 +2656,7 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@linear/sdk@95.2.0(graphql@16.13.2)':
+  '@linear/sdk@104.2.0(graphql@16.13.2)':
     dependencies:
       '@graphql-typed-document-node/core': 3.2.0(graphql@16.13.2)
     transitivePeerDependencies:
