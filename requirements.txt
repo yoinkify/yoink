@@ -1,1 +1,1 @@
-yt-dlp[default]==2026.11.23
+yt-dlp[default]==2026.12.6
